@@ -1,0 +1,7 @@
+board:
+  name: isolaetion
+  vendor: HaiZeus
+  socs:
+    - name: rp2040
+      variants:
+        - name: zmk
