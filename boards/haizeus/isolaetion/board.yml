@@ -1,8 +1,0 @@
-board:
-  name: isolaetion
-  full_name: isolaetion
-  vendor: haizeus
-  socs:
-    - name: rp2040
-      variants:
-        - name: zmk
