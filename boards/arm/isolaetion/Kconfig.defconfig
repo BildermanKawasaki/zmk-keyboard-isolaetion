@@ -3,8 +3,12 @@
 
 if BOARD_ISOLAETION
 
+config BOARD
+    default "isolaetion"
+    depends on SOC_RP2040
+
 config ZMK_KEYBOARD_NAME
-    default "HaiZeus isolaetion"
+    default "isolaetion"
 
 config RP2_FLASH_W25Q080
     default y

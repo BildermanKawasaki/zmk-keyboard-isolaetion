@@ -1,0 +1,9 @@
+file_format: "1"
+id: isolaetion
+name: HaiZeus isolaetion
+type: board
+arch: arm
+features:
+  - keys
+outputs:
+  - usb
