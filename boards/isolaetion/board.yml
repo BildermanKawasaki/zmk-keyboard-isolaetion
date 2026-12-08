@@ -1,6 +1,7 @@
 board:
   name: isolaetion
-  vendor: HaiZeus
+  full_name: Isolaetion
+  vendor: haizeus
   socs:
     - name: rp2040
       variants:
