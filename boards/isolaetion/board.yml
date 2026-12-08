@@ -1,7 +1,7 @@
 board:
   name: isolaetion
   full_name: Isolaetion
-  vendor: haizeus
+  vendor: other
   socs:
     - name: rp2040
       variants:
